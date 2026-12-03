@@ -1,0 +1,6 @@
+{
+  "name": "Danbooru Tag Extractor",
+  "description": "Danbooru tag extractor wrapper using HF Space John6666/danbooru-tags-transformer-v2-with-wd-tagger with pure HTML4 interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
